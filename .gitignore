@@ -1,0 +1,19 @@
+# Ambiente virtual
+env/
+.venv/
+venv/
+
+# Arquivos locais de teste/notas
+scrapbook/
+text.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Scrapy / dados gerados
+output/
+.scrapy/

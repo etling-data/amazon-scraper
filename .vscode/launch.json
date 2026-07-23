@@ -1,0 +1,32 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug: amazon_spider",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/run_spider.py",
+            "args": ["hp"],
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "justMyCode": true
+        },
+        {
+            "name": "Debug: scrapy crawl amazon_spider",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "scrapy",
+            "args": [
+                "crawl",
+                "amazon_spider",
+                "-a",
+                "target=hp",
+                "-s",
+                "ROBOTSTXT_OBEY=False"
+            ],
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "justMyCode": true
+        }
+    ]
+}
